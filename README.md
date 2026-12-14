@@ -17,9 +17,9 @@
 
 ### Sobre
 
-Desenvolvedor full stack em Recife, atualmente na **gcinet**. Fora da empresa, desenvolvo produtos do zero, da modelagem do domínio até a aplicação rodando em produção, cobrindo web, mobile e API.
+Desenvolvedor full stack em Recife, atualmente na **gcinet**. Gosto de entender o problema a fundo e acompanhar a solução de ponta a ponta: modelagem do domínio, web, mobile, API e deploy.
 
-**Projetos independentes recentes**
+**Projetos paralelos**
 - **Assembleias de condomínio:** app do morador, painel da administradora e APIs em ASP.NET Core para votações com valor jurídico, em que a integridade e a rastreabilidade do voto são requisito.
 - **CRM e site institucional:** console interno para receber e qualificar solicitações de atendimento, com gestão de conteúdo e indicadores.
 - **App de hábito diário:** app em React Native que bloqueia apps escolhidos pelo usuário até ele concluir a atividade do dia, com integração nativa no Android e no iOS.
