@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/brcneto">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Do+banco+de+dados+ao+deploy+%F0%9F%9A%80;Web+%E2%80%A2+Mobile+%E2%80%A2+APIs;Next.js+%7C+React+Native+%7C+ASP.NET+Core" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack;TypeScript+%E2%80%A2+C%23+%E2%80%A2+PostgreSQL;Web+%E2%80%A2+Mobile+%E2%80%A2+APIs" alt="Typing SVG"/>
 </a>
 
 <a href="https://www.linkedin.com/in/gilvan-neto-desenvolvedorweb"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -15,15 +15,15 @@
 <tr>
 <td width="58%" valign="top">
 
-### 💡 Quem sou
+### Sobre
 
-Sou desenvolvedor full stack e gosto de tirar a ideia do papel e entregar o produto completo: **site**, **painel administrativo**, **app mobile** e a **API** que sustenta tudo.
+Desenvolvedor full stack com foco em **TypeScript** e **C#**. Trabalho com front-end web e mobile e com back-end, usando PostgreSQL como banco principal.
 
-- ⚛️ **Front:** Next.js, React e React Native com Expo
-- 🧱 **Back:** ASP.NET Core e Node.js sobre PostgreSQL
-- 🐳 **Infra:** Docker, GitHub Actions e VPS com Nginx
-- 🧪 **Qualidade:** Vitest, Playwright, xUnit e Testcontainers
-- 📚 **Estudando:** estruturas de dados e arquitetura de software
+- **Front-end:** Next.js e React; apps mobile com React Native (Expo)
+- **Back-end:** APIs REST em ASP.NET Core (EF Core, JWT) e Node.js (Fastify)
+- **Arquitetura:** monorepos com web, mobile e API compartilhando tipos e validações
+- **Testes:** unitários e de integração com xUnit, Testcontainers e Vitest; E2E com Playwright
+- **Infra:** Docker, CI/CD com GitHub Actions e deploy em servidores Linux com Nginx
 
 </td>
 <td width="42%" valign="top" align="center">
