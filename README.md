@@ -67,7 +67,7 @@ Sou desenvolvedor full stack e gosto de tirar a ideia do papel e entregar o prod
   <img src="https://github-readme-stats.vercel.app/api?username=brcneto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&card_width=420" height="165"/>
   <img src="https://streak-stats.demolab.com?user=brcneto&theme=tokyonight&hide_border=true&locale=pt_BR" height="165"/>
   <br/><br/>
-  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/brcneto/brcneto/output/github-contribution-grid-snake.svg" />
+  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/brcneto/brcneto/output/github-contribution-grid-snake.svg?v=2" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,100:7aa2f7&height=100&section=footer" width="100%"/>
