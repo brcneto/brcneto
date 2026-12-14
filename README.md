@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/brcneto">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack;TypeScript+%E2%80%A2+C%23+%E2%80%A2+PostgreSQL;Web+%E2%80%A2+Mobile+%E2%80%A2+APIs" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=7AA2F7&center=true&vCenter=true&width=620&lines=Desenvolvedor+Full+Stack;Web+%E2%80%A2+Mobile+%E2%80%A2+APIs" alt="Typing SVG"/>
 </a>
 
 <a href="https://www.linkedin.com/in/gilvan-neto-desenvolvedorweb"><img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
@@ -17,13 +17,17 @@
 
 ### Sobre
 
-Desenvolvedor full stack com foco em **TypeScript** e **C#**. Trabalho com front-end web e mobile e com back-end, usando PostgreSQL como banco principal.
+Desenvolvedor full stack em Recife, atualmente na **gcinet**. Fora da empresa, desenvolvo produtos do zero, da modelagem do domínio até a aplicação rodando em produção, cobrindo web, mobile e API.
 
-- **Front-end:** Next.js e React; apps mobile com React Native (Expo)
-- **Back-end:** APIs REST em ASP.NET Core (EF Core, JWT) e Node.js (Fastify)
-- **Arquitetura:** monorepos com web, mobile e API compartilhando tipos e validações
-- **Testes:** unitários e de integração com xUnit, Testcontainers e Vitest; E2E com Playwright
-- **Infra:** Docker, CI/CD com GitHub Actions e deploy em servidores Linux com Nginx
+**Projetos independentes recentes**
+- **Assembleias de condomínio:** app do morador, painel da administradora e APIs em ASP.NET Core para votações com valor jurídico, em que a integridade e a rastreabilidade do voto são requisito.
+- **CRM e site institucional:** console interno para receber e qualificar solicitações de atendimento, com gestão de conteúdo e indicadores.
+- **App de hábito diário:** app em React Native que bloqueia apps escolhidos pelo usuário até ele concluir a atividade do dia, com integração nativa no Android e no iOS.
+
+**Como trabalho**
+- Registro requisitos e decisões técnicas antes de implementar
+- Testes de integração contra banco real e CI em todo push
+- Cuido do deploy: Docker, GitHub Actions e servidores Linux com Nginx
 
 </td>
 <td width="42%" valign="top" align="center">
