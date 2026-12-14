@@ -71,7 +71,11 @@ Desenvolvedor full stack em Recife, atualmente na **gcinet**. Gosto de entender 
   <img src="https://github-readme-stats.vercel.app/api?username=brcneto&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&hide_rank=true&card_width=420" height="165"/>
   <img src="https://streak-stats.demolab.com?user=brcneto&theme=tokyonight&hide_border=true&locale=pt_BR" height="165"/>
   <br/><br/>
-  <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/brcneto/brcneto/output/github-contribution-grid-snake.svg?v=2" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/brcneto/brcneto/output/github-contribution-grid-snake-dark.svg?v=3" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/brcneto/brcneto/output/github-contribution-grid-snake.svg?v=3" />
+    <img alt="Cobrinha comendo minhas contribuições" src="https://raw.githubusercontent.com/brcneto/brcneto/output/github-contribution-grid-snake-dark.svg?v=3" />
+  </picture>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:bb9af7,100:7aa2f7&height=100&section=footer" width="100%"/>
