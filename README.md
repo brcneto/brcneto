@@ -62,7 +62,7 @@ Desenvolvedor full stack em Recife, atualmente na **gcinet**. Gosto de entender 
 
 <div align="center">
   <a href="https://github.com/brcneto/Portfolio-Next"><img src="https://github-readme-stats.vercel.app/api/pin/?username=brcneto&repo=Portfolio-Next&theme=tokyonight&hide_border=true&description_lines_count=2"/></a>
-  <a href="https://github.com/brcneto/agenda"><img src="https://github-readme-stats.vercel.app/api/pin/?username=brcneto&repo=agenda&theme=tokyonight&hide_border=true&description_lines_count=2"/></a>
+  <a href="https://github.com/brcneto/API_Rest"><img src="https://github-readme-stats.vercel.app/api/pin/?username=brcneto&repo=API_Rest&theme=tokyonight&hide_border=true&description_lines_count=2"/></a>
 </div>
 
 ## 🐍 Atividade
